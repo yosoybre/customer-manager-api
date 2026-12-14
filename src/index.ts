@@ -1,6 +1,8 @@
 import "dotenv/config";
 import cors from "cors";
 import express from "express";
+import { errorHandler } from "./middlewares/error-handler.js";
+import { clienteRoutes } from "./routes/cliente.routes.js";
 
 const app = express();
 const port = Number(process.env.PORT) || 3000;
@@ -12,6 +14,9 @@ app.use(express.json());
 app.get("/health", (_req, res) => {
   res.json({ status: "ok" });
 });
+
+app.use("/clientes", clienteRoutes);
+app.use(errorHandler); 
 
 app.listen(port, () => {
   console.log(`API en http://localhost:${port}`);
