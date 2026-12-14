@@ -1,12 +1,10 @@
 # customer-manager-api
 
-# Customer Manager API
-
 Node, Express, TypeScript, Prisma y SQLite.
 
 ## Cómo levantarlo
 
-Requiere Node.js (versión usada: la que muestra `node -v`).
+Requiere Node.js (probado con v18.20.8).
 
 1. `npm install`
 2. Copiar `.env.example` como `.env`

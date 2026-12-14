@@ -28,5 +28,5 @@ export const actualizar = async (req: Request, res: Response) => {
 
 export const eliminar = async (req: Request, res: Response) => {
   await service.eliminar(idSchema.parse(req.params.id));
-  res.status(204).end();
+  res.status(200).json({ mensaje: "Cliente eliminado correctamente" });
 };
